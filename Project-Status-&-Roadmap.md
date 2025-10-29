@@ -47,7 +47,7 @@ Status: 🟡 In Progress – Target: Jan 2026
 
 Focus Areas:
 
-* Encryption on rest for handling Database and API storage
+* Environment variables encryption for handling Database and API credentials
 * API Catalog
 * Database Catalog
 * Code node type for using on diagram design (to allow 100% coding in the diagram)
