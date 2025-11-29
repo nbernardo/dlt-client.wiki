@@ -34,8 +34,6 @@ Key Achievements and Features:
 * Pipelines versioning (to support safe iteration/rollback in the future)
 * Monitor pipeline run
 * App-level DuckDB lock management for safe concurrency
-* Connection Node type to leverage connection string kind of connectivity
-
 
 
 <br><br>
@@ -55,6 +53,7 @@ Focus Areas:
 * Script to diagram conversion
 * Pipeline merging
 * SQL DB node type as pipeline destination
+* Connection Node type to leverage connection string kind of connectivity
 
 
 <br><br>
