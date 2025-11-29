@@ -54,6 +54,7 @@ Focus Areas:
 * Pipeline merging
 * SQL DB node type as pipeline destination
 * Connection Node type to leverage connection string kind of connectivity
+* POC (initial implementation) of AI Agent to talk about Diagram (e.g. diagram drafting)
 
 
 <br><br>
