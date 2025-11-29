@@ -49,10 +49,11 @@ Focus Areas:
 
 * Environment variables encryption for handling Database and API credentials
 * API Catalog
-* Database Catalog
-* Code node type for using on diagram design (to allow 100% coding in the diagram)
+* Database Catalog (SQL Datavases)
+* Code node type for using on diagram design (to allow 100% coding node type for data sourcing in the diagram)
 * Script to diagram conversion
 * Pipeline merging
+* SQL DB node type as pipeline destination
 
 
 <br><br>
