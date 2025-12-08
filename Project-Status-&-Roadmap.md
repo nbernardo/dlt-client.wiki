@@ -51,9 +51,9 @@ Focus Areas:
 * Database Catalog (SQL Datavases)
 * Code node type for using on diagram design (to allow 100% coding node type for data sourcing in the diagram)
 * Script to diagram conversion
-* Pipeline merging
+* ~~Pipeline merging~~ (This will be part of multi-pipelines orchestration and interconnection implementation phase)
 * SQL DB node type as pipeline destination
-* Connection Node type to leverage connection string kind of connectivity
+* ~~Connection Node type to leverage connection string kind of connectivity~~ (Moved to MVP3)
 * POC (initial implementation) of AI Agent to talk about Diagram (e.g. diagram drafting)
 
 
@@ -66,7 +66,7 @@ Focus Areas:
 Status: 🔵 Planned – Target: Mar 2026
 
 Focus Areas:
-
+* Connection Node type to leverage connection string kind of connectivity
 * In built Note Book expansion
 * Multi SQL editor in parallel for query result comparison
 
