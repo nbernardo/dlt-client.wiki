@@ -40,9 +40,9 @@ Key Achievements and Features:
 
 ***
 
-🚧 Phase/MVP 2: Secure connection external data source & Pipeline extension (In Progress)
+✅ Phase/MVP 2: Secure connection external data source & Pipeline extension (In Progress)
 
-Status: 🟡 In Progress – Target: Jan 2026
+Status: 🟢 Completed - Jan 2026
 
 Focus Areas:
 
@@ -61,13 +61,16 @@ Focus Areas:
 
 ***
 
-🔮 Phase/MVP3 3: Code management & Running expansion (In Progress)
+🚧 Phase/MVP3 3: Code management & Running expansion (In Progress)
 
-Status: 🔵 Planned – Target: Mar 2026
+Status: 🔵 Planned – Target: Apr 2026
 
 Focus Areas:
-* Connection Node type to leverage connection string kind of connectivity
-* In built Note Book expansion
+* ~Connection Node type to leverage connection string kind of connectivity~ (This was replaced on MVP2 with Secret manager)
+* Multi transformations step
+* New transformations type via point and Click/UI (e.g. Aggregation)
+* 
+* ~In built Note Book expansion~
 * Multi SQL editor in parallel for query result comparison
 
 
