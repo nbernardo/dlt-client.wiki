@@ -67,15 +67,20 @@ Status: 🔵 Planned – Target: Apr 2026
 
 Focus Areas:
 * ~Connection Node type to leverage connection string kind of connectivity~ (This was replaced on MVP2 with Secret manager)
-* Multi transformations step
-* New transformations type via point and Click/UI (e.g. Aggregation)
-* 
-* ~In built Note Book expansion~
-* Multi SQL editor in parallel for query result comparison
+1 Multi transformations step
+2 New transformations type via point and Click/UI (e.g. Aggregation)
+3 Writing to Oracle as Destination using Polars (This will be part of MVP2.1)
+4 Multi Destination
+5 Schedule/Run for fetching a defineds amount of Batch also specifying batch size
+6 Test connection of some non DB source types (e.g. API, Kafka, DLTCode - Databricks, Bigquery, etc.)
+7 Enable transformation for sources like API, Kafka, etc.
+8 Query DB destinations after data is dumped into there, etc.
+ ~In built Note Book expansion~
+9 Multi SQL editor in parallel for query result comparison
 
 
 <br><br>
 
 Stay Updated
 
-🔗 LinkedIn: [Client DLT](https://www.linkedin.com/company/109523240/admin/page-posts/published/)
+🔗 LinkedIn: [e2e-Data](https://www.linkedin.com/company/109523240/admin/page-posts/published/)
