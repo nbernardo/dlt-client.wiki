@@ -78,7 +78,7 @@ Focus Areas:
 
 * ~In built Note Book expansion~
 
-9. Multi SQL editor in parallel for query result comparison
+9. ~Multi SQL editor in parallel for query result comparison~
 10. Logging improvements
 11. Persistent logging
 
