@@ -72,8 +72,8 @@ Focus Areas:
 3. Writing to Oracle as Destination using Polars (This will be part of MVP2.1)
 4. Multi Destination
 5. Schedule/Run for fetching a defineds amount of Batch also specifying batch size
-6. Test connection of some non DB source types (e.g. API, Kafka, DLTCode - Databricks, Bigquery, etc.)
-7. Enable transformation for sources like API, Kafka, etc.
+6. * Test connection of some non DB source types (e.g. API, Kafka, DLTCode - Databricks, Bigquery, etc.)
+7. * Enable transformation for sources like API, Kafka, etc.
 8. Query DB destinations after data is dumped into there, etc.
 
 * ~In built Note Book expansion~
