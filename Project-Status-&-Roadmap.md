@@ -69,7 +69,7 @@ Focus Areas:
 * ~Connection Node type to leverage connection string kind of connectivity~ (This was replaced on MVP2 with Secret manager)
 1. Multi transformations step
 2. New transformations type via point and Click/UI (e.g. Aggregation)
-3. Writing to Oracle as Destination using Polars (This will be part of MVP2.1)
+3. Writing to Oracle as Destination using Polars (Pending)
 4. Multi Destination
 5. Schedule/Run for fetching a defineds amount of Batch also specifying batch size
 6. * Test connection of some non DB source types (e.g. API, Kafka, DLTCode - Databricks, Bigquery, etc.)
