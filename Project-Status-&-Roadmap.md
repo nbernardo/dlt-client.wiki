@@ -2,7 +2,7 @@
 
 🚀 Project Overview
 
-Project: Client DLT
+Project: e2e-Data
 Goal: Simplify data pipeline creation, management, and monitoring, enabling both technical and non-technical users to automate data workflows without heavy coding.
 
 
