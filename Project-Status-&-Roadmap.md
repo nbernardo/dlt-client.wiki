@@ -67,20 +67,28 @@ Status: 🔵 Planned – Target: Apr 2026
 
 Focus Areas:
 * ~Connection Node type to leverage connection string kind of connectivity~ (This was replaced on MVP2 with Secret manager)
+1. ✅ New transformations type via point and Click/UI (e.g. Aggregation)
+3. Schedule/Run for fetching a defined amount of Batch also specifying batch size
+4. Query DB destinations after data is dumped into there, etc.
+5. Expand pipeline AI Agent for talking about the logs providing insights from it
+6. ~Multi SQL editor in parallel for query result comparison~
+7. ✅ Logging improvements
+8. ✅ Persistent logging
+
+
+<br><br>
+
+🚧 Phase 4: Multi Transformation and Destinations
+
+Status: 🔵 Planned – Target: Jun 2026
+
+Focus Areas:
 1. Multi transformations step
-2. New transformations type via point and Click/UI (e.g. Aggregation)
-3. Writing to Oracle as Destination using Polars (Pending)
-4. Multi Destination
-5. Schedule/Run for fetching a defineds amount of Batch also specifying batch size
-6. * Test connection of some non DB source types (e.g. API, Kafka, DLTCode - Databricks, Bigquery, etc.)
-7. * Enable transformation for sources like API, Kafka, etc.
-8. Query DB destinations after data is dumped into there, etc.
-
-* ~In built Note Book expansion~
-
-9. ~Multi SQL editor in parallel for query result comparison~
-10. ✅ Logging improvements
-11. ✅ Persistent logging
+2. Writing to Oracle as Destination using Polars (Pending)
+3. Multi Destination
+4. * Test connection of some non DB source types (e.g. API, Kafka, DLTCode - Databricks, Bigquery, etc.)
+5. * Enable transformation for sources like API, Kafka, etc.
+6. * User management.
 
 
 <br><br>
