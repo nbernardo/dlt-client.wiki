@@ -69,7 +69,7 @@ Focus Areas:
 * ~Connection Node type to leverage connection string kind of connectivity~ (This was replaced on MVP2 with Secret manager)
 1. ✅ New transformations type via point and Click/UI (e.g. Aggregation)
 3. Schedule/Run for fetching a defined amount of Batch also specifying batch size
-4. Query DB destinations after data is dumped into there, etc.
+4. ✅ Query DB destinations after data is dumped into there, etc.
 5. Expand pipeline AI Agent for talking about the logs providing insights from it
 6. ~Multi SQL editor in parallel for query result comparison~
 7. ✅ Logging improvements
